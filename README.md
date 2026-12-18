@@ -101,7 +101,7 @@ pyinstaller --onefile --console --name wsdcf_unlock ^
 
 ## 简体中文
 
-把 DMM / FANZA 的 `.wsdcf`（WebStream DRM 容器）解密成标准可播放的 **MP4**——全程离线，不需要密钥、账号、额度，也不联网。
+把 DMM / FANZA 的 `.wsdcf`（WebStream DRM 容器）解密成标准可播放的 **MP4**
 
 ### 原理
 
