@@ -1,6 +1,6 @@
 # wsdcf-unlock
 
-Decrypt DMM / FANZA `.wsdcf` (WebStream DRM) containers into a standard, playable **MP4** — fully offline, with no license key, no account, no quota and no network.
+Decrypt DMM / FANZA `.wsdcf` (WebStream DRM) containers into a standard, playable **MP4** 
 
 **Language:** [English](#english) · [简体中文](#简体中文)
 
